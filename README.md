@@ -95,6 +95,4 @@ El PDF contiene 29 páginas e incorpora el procedimiento de cada fase, las captu
 
 [5] Intuitem, “CISO Assistant Community Edition,” repositorio de software. [En línea]. Disponible en: <https://github.com/intuitem/ciso-assistant-community>. Consultado: 1 dic. 2026.
 
----
 
-**Nota de transparencia:** este repositorio conserva la autoría y el historial de contribuciones reales. No simula la participación de un segundo integrante ni presenta las cuentas funcionales de la plataforma como usuarios humanos independientes.
