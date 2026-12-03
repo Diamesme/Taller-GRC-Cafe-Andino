@@ -50,9 +50,15 @@ El ejercicio se realizó individualmente. Por transparencia, la siguiente tabla 
 | Fase 6. Consolidación ejecutiva | Juan Jose Pineda Giraldo | Síntesis de resultados, análisis y recomendaciones. | No aplica; ejecución individual. |
 | Informe PDF | Juan Jose Pineda Giraldo | Elaboración del informe paso a paso y selección de evidencias. | No hubo coautoría ni revisión cruzada independiente. |
 | README y repositorio | Juan Jose Pineda Giraldo | Documentación y publicación del material académico. | No aplica; contribución individual. |
-| Video | Pendiente | Se preparará y publicará como producto posterior. | Se indicará la participación real en el video. |
+| Video | Publicado en YouTube | Registro audiovisual de la exposición del taller. | La autoría y participación se describen conforme a la ejecución individual. |
 
 Esta tabla no reemplaza la condición de trabajo en pareja descrita en la guía académica. Expone la modalidad en que efectivamente se desarrolló la actividad.
+
+## Video de exposición
+
+La presentación del taller se encuentra publicada en YouTube:
+
+- **Video:** [Exposición del Taller GRC – Café Andino S.A.S.](https://youtu.be/MBaLH2T7sVc)
 
 ## Hallazgos y limitaciones relevantes
 
